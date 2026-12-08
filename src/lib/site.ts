@@ -2,7 +2,7 @@
 export const site = {
   name: "Global Economy Designers",
   brand: "EJOWA Health & Beauty Solution",
-  poweredBy: "Powered by AIM Global, Nigeria",
+  poweredBy: "EJOWA Health & Beauty Solution",
   // WhatsApp numbers in international format, digits only.
   whatsapp: ["2348114155533", "2348020310384"],
   // Applications are sent to this WhatsApp number.
