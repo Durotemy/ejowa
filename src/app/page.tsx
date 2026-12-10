@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ApplicationForm } from "./application-form";
 import { formatPhone, site, waLink } from "@/lib/site";
 
@@ -107,9 +108,13 @@ export default function Home() {
       <header className="sticky top-0 z-20 border-b border-black/5 bg-white/80 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
           <a href="#" className="flex items-center gap-2.5">
-            <span className="grid h-9 w-9 place-items-center rounded-full bg-brand text-lg font-extrabold text-white">
-              E
-            </span>
+            <Image
+              src="/brand/global-economy-designers.png"
+              alt="Global Economy Designers"
+              width={768}
+              height={768}
+              className="h-12 w-12 object-contain"
+            />
             <span className="leading-tight">
               <span className="block text-sm font-extrabold tracking-tight">
                 GLOBAL ECONOMY DESIGNERS
