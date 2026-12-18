@@ -106,20 +106,22 @@ export default function Home() {
     <>
       {/* Header */}
       <header className="sticky top-0 z-20 border-b border-black/5 bg-white/80 backdrop-blur">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-          <a href="#" className="flex items-center gap-2.5">
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-3 py-3 sm:px-6 sm:py-4">
+          <a href="#" className="flex items-center gap-2 sm:gap-2.5">
             <Image
               src="/brand/global-economy-designers.png"
               alt="Global Economy Designers"
               width={768}
               height={768}
-              className="h-12 w-12 object-contain"
+              className="h-10 w-10 object-contain sm:h-12 sm:w-12"
             />
             <span className="leading-tight">
-              <span className="block text-sm font-extrabold tracking-tight">
+              <span className="block text-[11px] font-extrabold tracking-tight sm:text-sm">
                 GLOBAL ECONOMY DESIGNERS
               </span>
-              <span className="block text-[11px] text-muted">{site.brand}</span>
+              <span className="block text-[9px] text-muted sm:text-[11px]">
+                {site.brand}
+              </span>
             </span>
           </a>
           <nav className="hidden items-center gap-8 text-sm font-medium text-muted md:flex">
@@ -135,7 +137,7 @@ export default function Home() {
           </nav>
           <a
             href="#apply"
-            className="rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white hover:bg-brand-dark"
+            className="shrink-0 whitespace-nowrap rounded-full bg-brand px-3 py-2 text-[11px] font-semibold text-white hover:bg-brand-dark sm:px-5 sm:py-2.5 sm:text-sm"
           >
             Join now
           </a>
